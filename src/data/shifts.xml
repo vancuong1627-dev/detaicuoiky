@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shifts>
+    <shift>
+        <userId>1</userId>
+        <userName>Admin</userName>
+        <date>2026-04-28</date>
+        <shiftType>MORNING</shiftType>
+        <startTime>06:00</startTime>
+        <endTime>14:00</endTime>
+    </shift>
+    <shift>
+        <userId>2</userId>
+        <userName>Nhan Vien 1</userName>
+        <date>2026-04-28</date>
+        <shiftType>AFTERNOON</shiftType>
+        <startTime>14:00</startTime>
+        <endTime>22:00</endTime>
+    </shift>
+</shifts>
